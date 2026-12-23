@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "source_release": "12536f1bede6a067",
-  "source_manifest_sha256": "465d4239035cb1af1520e54ae8e588cecbc9010045c2417e4fc5c82e15abcb69",
+  "source_release": "80e5b751361a94f5",
+  "source_manifest_sha256": "fa0f64ab348836ddfce6941f8f34517a76bb0fe5224c1059789409f9998752d4",
   "source_commit": "7b63ac349ae8186801cc2cf1f2dd9f957246e075",
-  "exported_at": "2026-12-21T00:26:40.490509+00:00",
+  "exported_at": "2026-12-23T03:13:51.227511+00:00",
   "research_run": "e6462b99e8e507ff",
-  "weekly_run": "499c216744ab38ba",
+  "weekly_run": "4cbaf7e923e97391",
   "source_files": {
     "web/src/ClinicStudy.jsx": "a4857e732e04c6d8df267a142634947a91a04a81699049b486a081c91565e5e4",
     "web/src/Forecasts.jsx": "4be8b348aa78a8f463b32a6c4d6c8c0e0374a6f4e70860ab6fc020cb26fd634a",
@@ -58,7 +58,7 @@
     "assets/index-D0x9w2MH.js": "20651ca687f1cab05fa94f56ee77a4b1f34f832d320a400e6536e6690612eb13",
     "assets/inter-latin-variable-8kRkwJBP.woff2": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
     "assets/sora-latin-variable-5v9NviDD.woff2": "3902474d3ece89c8580d5ef3325cf58753e6e45a86f9957b4dacc4fce2e7fde1",
-    "data/dashboard.json": "7fd9447fe00591f17a16d008017e0b8fb191b5dfcbc958316820ce5bdac90177",
+    "data/dashboard.json": "791971f193a3bf24038b1ad7b0c4b3e9eb758ba1d04720a436a0446e9d06ca53",
     "index.html": "a8f730d99aab988924cc18ffd5560244cbec1e8e3f8a6be7b89969b814ce8ea3"
   }
 }
